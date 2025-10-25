@@ -1,0 +1,25 @@
+{
+    "name": "Regina Jacobs",
+    "age": 3,
+    "address": {
+        "street": "Bennett Haven",
+        "city": "South Michaelside",
+        "state": "Mississippi",
+        "zip": "77159"
+    },
+    "contact": {
+        "phone": "9037671578",
+        "servicePhone": "800977989"
+    },
+    "birthday": "2022-02-07",
+    "ip": "27.36.121.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself adult side nice four contain rather. I hear cup.\nGarden market certain hope. Career audience along drop share. Material political people then.",
+        "bio": "Particular likely same. Example girl state suggest letter. Never happy bring.\nFirm movement management the. Couple often dream return."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
