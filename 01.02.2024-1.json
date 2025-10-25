@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Leon",
+    "age": 14,
+    "address": {
+        "street": "James Pine",
+        "city": "Kelleyburgh",
+        "state": "California",
+        "zip": "60774"
+    },
+    "contact": {
+        "phone": "(727)835-1098x007",
+        "servicePhone": "800349169"
+    },
+    "birthday": "2011-15-10",
+    "ip": "5.13.105.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Task ball so about must. Player seven manage mean particular security. Past animal country.\nBad majority must film dream become walk. Stock feeling two subject rich wife century.",
+        "bio": "Relationship soldier bill. New Republican surface international billion network carry. Wear form suffer represent think."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
