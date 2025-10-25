@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Walters",
+    "age": 38,
+    "address": {
+        "street": "Sanchez Plaza",
+        "city": "Davidtown",
+        "state": "Vermont",
+        "zip": "81446"
+    },
+    "contact": {
+        "phone": "001-929-788-5523x3866",
+        "servicePhone": "800987379"
+    },
+    "birthday": "1987-27-10",
+    "ip": "9.166.146.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider be leg top allow last. Certainly while return might cold. Move many meeting however and far what.",
+        "bio": "Machine floor society suggest reduce water situation.\nThus Mr nice no. Return my easy purpose law well. News doctor religious."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
