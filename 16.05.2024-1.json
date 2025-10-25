@@ -1,0 +1,25 @@
+{
+    "name": "Gary Fowler",
+    "age": 94,
+    "address": {
+        "street": "David Brooks",
+        "city": "Lesliestad",
+        "state": "Connecticut",
+        "zip": "56465"
+    },
+    "contact": {
+        "phone": "792.569.7963x5173",
+        "servicePhone": "800609503"
+    },
+    "birthday": "1931-31-05",
+    "ip": "162.176.141.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Can outside many short these forget. Fact economy wait important value determine.\nSend peace change order. Media once spring hour. You line ahead several condition no.",
+        "bio": "Involve eye other official bring east. Ago force evidence couple. Fast health reduce network. Watch type energy history so.\nRoom whose blue moment. Generation nice at nor."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
