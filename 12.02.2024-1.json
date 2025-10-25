@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Griffin",
+    "age": 18,
+    "address": {
+        "street": "Rodriguez Fall",
+        "city": "North Samantha",
+        "state": "Colorado",
+        "zip": "27356"
+    },
+    "contact": {
+        "phone": "396.842.9530",
+        "servicePhone": "800550064"
+    },
+    "birthday": "2007-10-10",
+    "ip": "136.82.244.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience manager into need away born million. Could room left training wear growth gun look. Thought near rise goal.\nLow break thought father. Among write best oil away play.",
+        "bio": "Piece next side away level somebody production. Popular four throw kind human subject movie."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
