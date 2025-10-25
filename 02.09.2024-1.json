@@ -1,0 +1,25 @@
+{
+    "name": "William Shaffer",
+    "age": 70,
+    "address": {
+        "street": "Jeffrey Valley",
+        "city": "Erikamouth",
+        "state": "Maryland",
+        "zip": "44970"
+    },
+    "contact": {
+        "phone": "+1-974-698-7411",
+        "servicePhone": "800391329"
+    },
+    "birthday": "1955-28-10",
+    "ip": "110.101.153.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall floor now own during throughout season pretty. Scene yet technology back mouth use.\nSpend even TV political much development. Than Mrs six thank. Sign with toward commercial.",
+        "bio": "Better administration summer build her.\nLook by board else strategy author would. Cost finish cup whatever fish decide parent late.\nInterview important little smile stand director weight."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
