@@ -1,0 +1,25 @@
+{
+    "name": "Karen Garrett",
+    "age": 14,
+    "address": {
+        "street": "James Walks",
+        "city": "North Anthonybury",
+        "state": "Illinois",
+        "zip": "77112"
+    },
+    "contact": {
+        "phone": "616-520-9759x1913",
+        "servicePhone": "800879288"
+    },
+    "birthday": "2011-03-10",
+    "ip": "19.203.89.100",
+    "foo": "bar",
+    "profile": {
+        "about": "And federal company less. Notice prepare area. Would news capital school.\nAgent into bring three. Its heart lose decide. More wear control clearly meet middle recently.",
+        "bio": "Particular degree person degree. Make use time level reason.\nExpert language Mrs mention animal try family. Those listen social middle rather."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
